@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="最近のAIトレンドを、エージェント、推論モデル、マルチモーダル、小型モデル、連携標準、フィジカルAI、ガバナンス、働き方の観点から包括的にまとめたテストWebページです。">
+  <title>AIトレンド総覧 2026 | testwebpage</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="ページ先頭へ">AI<span>Trends</span></a>
+    <nav class="nav" aria-label="メインナビゲーション">
+      <a href="#overview">概要</a>
+      <a href="#trends">トレンド</a>
+      <a href="#timeline">年表</a>
+      <a href="#risks">課題</a>
+      <a href="#sources">出典</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">ダーク表示</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">TEST WEB PAGE / UPDATED 2026-12-27</p>
+      <h1>AIは「答える道具」から<br>「仕事を進める基盤」へ</h1>
+      <p class="lead">
+        最近のAIトレンドは、単にモデルが賢くなることだけではありません。
+        自律的に手順を実行するエージェント、じっくり考える推論モデル、文字・画像・音声・動画を横断するマルチモーダル化、
+        小型・省コスト化、外部ツールとの連携標準、そして安全性と規制への対応が同時に進んでいます。
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#trends">8つのトレンドを見る</a>
+        <a class="button" href="#review">査読メモを確認</a>
+      </div>
+      <p class="note">
+        ※ 本ページはテスト用です。数値には調査対象・定義・時期の違いがあるため、出典と注記を併記しています。
+        予測と実績は区別して読んでください。
+      </p>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">OVERVIEW</p>
+        <h2>まず押さえる4つの数字</h2>
+        <p>普及は速い一方で、全社展開やエージェントの本格運用はまだ途上です。この「広がり」と「深さ」の差が現在の特徴です。</p>
+      </div>
+
+      <div class="stats">
+        <article class="stat-card">
+          <p class="stat-value"><span data-count="88">0</span>%</p>
+          <h3>組織でのAI利用</h3>
+          <p>2025年の調査で、少なくとも1つの業務機能でAIを定期利用すると答えた組織の割合。</p>
+          <p class="source-label">出典: McKinsey / Stanford AI Index 2026</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value"><span data-count="53">0</span>%</p>
+          <h3>生成AIの人口普及</h3>
+          <p>生成AIは大衆向け登場から約3年で人口レベルの普及率が約53%に達したと報告されています。</p>
+          <p class="source-label">出典: Stanford AI Index 2026</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value"><span data-count="58.8" data-decimals="1">0</span>%</p>
+          <h3>日本の個人利用経験</h3>
+          <p>2025年度調査（15〜69歳）で生成AIサービスの利用経験がある人の割合。対象年齢が前回から拡大しています。</p>
+          <p class="source-label">出典: 総務省『令和8年版 情報通信白書』概要</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-value"><span data-count="23">0</span>%</p>
+          <h3>エージェントを拡大中</h3>
+          <p>AIエージェントを少なくとも実験している組織は62%、いずれかの領域で拡大中は23%と報告されています。</p>
+          <p class="source-label">出典: McKinsey State of AI 2025</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="trends" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">TRENDS</p>
+        <h2>包括的に見る8つのトレンド</h2>
+        <p>カテゴリで絞り込んだり、キーワードで検索したりできます。各カードの「詳しく見る」で、活用例と注意点を開けます。</p>
+      </div>
+
+      <div class="controls" aria-label="トレンドの絞り込み">
+        <div class="filters" role="group" aria-label="カテゴリ">
+          <button class="filter is-active" type="button" data-filter="all">すべて</button>
+          <button class="filter" type="button" data-filter="technology">技術</button>
+          <button class="filter" type="button" data-filter="business">業務・産業</button>
+          <button class="filter" type="button" data-filter="society">社会・制度</button>
+        </div>
+        <label class="search">
+          <span>検索</span>
+          <input id="trendSearch" type="search" placeholder="例: エージェント、規制、ロボット" autocomplete="off">
+        </label>
+      </div>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+
+      <div id="trendGrid" class="trend-grid">
+        <article class="trend-card" data-category="technology business" data-keywords="エージェント 自律 ワークフロー ツール 実行 agent">
+          <p class="tag">01 / 技術・業務</p>
+          <h3>AIエージェント化</h3>
+          <p>質問に答えるだけでなく、目標を受けて計画を立て、検索・ファイル作成・システム操作など複数手順を実行する方向へ進んでいます。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 調査から資料の草案作成、問い合わせ対応、定型業務の進行管理。</p>
+            <p><strong>注意点:</strong> 誤った手順を最後まで実行する危険があるため、権限の最小化、ログ、重要な操作前の人間確認が重要です。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="technology" data-keywords="推論 reasoning 思考 数学 コーディング 計画">
+          <p class="tag">02 / 技術</p>
+          <h3>推論モデルの主流化</h3>
+          <p>すぐに答えを出すのではなく、計算資源を使って段階的に検討することで、複雑な問題やコーディングへの対応力を高めるモデルが広がっています。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 設計案の比較、コード修正、数学・分析タスク、長文資料の整合性確認。</p>
+            <p><strong>注意点:</strong> 応答時間とコストが増える場合があり、簡単な作業では通常モデルや小型モデルの方が適することもあります。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="technology business" data-keywords="マルチモーダル 画像 音声 動画 テキスト multimodal">
+          <p class="tag">03 / 技術・業務</p>
+          <h3>マルチモーダル化</h3>
+          <p>テキストだけでなく、画像・音声・動画・表・コードを組み合わせて理解・生成する機能が標準的な期待になりつつあります。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 会議音声から議事録とタスクを作成、画像を見ながらの点検支援、動画の要約。</p>
+            <p><strong>注意点:</strong> 顔・声などの生体情報や著作物を含む素材は、同意・権利・保存方法を別途確認する必要があります。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="technology business" data-keywords="小型モデル SLM オンデバイス エッジ 省コスト プライバシー">
+          <p class="tag">04 / 技術・業務</p>
+          <h3>小型モデルとオンデバイスAI</h3>
+          <p>すべてを巨大モデルで処理するのではなく、用途に合わせた小型モデルを端末や近くの環境で動かし、速度・費用・プライバシーを最適化する流れがあります。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> スマートフォン内の要約・翻訳、工場や店舗での即時判定、オフライン環境での支援。</p>
+            <p><strong>注意点:</strong> 小型化で得意範囲が狭くなるため、難しい判断は上位モデルや人間へ引き継ぐ設計が有効です。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="technology business" data-keywords="MCP 連携 API ツール データ 標準 プロトコル">
+          <p class="tag">05 / 技術・業務</p>
+          <h3>連携標準とツール接続</h3>
+          <p>AIが外部データや業務ツールへ接続する方法を共通化する動きが進んでいます。代表例の一つが、2024年11月に発表されたModel Context Protocol（MCP）です。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 文書、データベース、カレンダー、開発ツールを横断した検索と操作。</p>
+            <p><strong>注意点:</strong> 接続先が増えるほど攻撃面も広がります。認証、アクセス範囲、監査ログ、信頼できる接続先の選定が欠かせません。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="technology business society" data-keywords="フィジカルAI ロボット 自動運転 製造 倉庫 身体">
+          <p class="tag">06 / 技術・産業</p>
+          <h3>フィジカルAIとロボティクス</h3>
+          <p>画面の中の生成から、センサーで環境を捉えて機械やロボットを動かす応用へ関心が広がっています。ただし、家庭など複雑な環境では成功率や安全性に大きな課題が残ります。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 倉庫・製造・点検など、環境を管理しやすい現場での自動化。</p>
+            <p><strong>注意点:</strong> ソフトウェアの誤りが身体的損害につながり得るため、シミュレーション、冗長化、安全停止の設計が前提です。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="society business" data-keywords="規制 ガバナンス EU AI法 安全 透明性 著作権 プライバシー">
+          <p class="tag">07 / 社会・制度</p>
+          <h3>ガバナンスと規制の実装</h3>
+          <p>AIの利用拡大に合わせ、透明性、リスク管理、説明責任を制度や社内統制へ組み込む段階に入っています。EUのAI法は段階的に適用が進んでいます。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>実務上の論点:</strong> 利用目的の記録、生成物であることの表示、個人情報、著作権、モデル・データの来歴、事故時の対応。</p>
+            <p><strong>注意点:</strong> 適用日や義務は用途・地域・提供者／利用者の立場で異なります。法務判断は最新の公式情報で確認してください。</p>
+          </div>
+        </article>
+
+        <article class="trend-card" data-category="business society" data-keywords="働き方 生産性 雇用 スキル ワークフロー 業務改革 業界特化">
+          <p class="tag">08 / 業務・社会</p>
+          <h3>ワークフロー再設計とスキル変化</h3>
+          <p>成果の差は、ツールを既存業務に上乗せするか、役割分担と手順そのものを見直すかで生まれます。業界・業務に特化したAIの重要性も高まっています。</p>
+          <button class="details-toggle" type="button" aria-expanded="false">詳しく見る</button>
+          <div class="details" hidden>
+            <p><strong>活用例:</strong> 顧客対応、ソフトウェア開発、マーケティング、ナレッジ管理などでの手順再設計。</p>
+            <p><strong>注意点:</strong> 雇用や若手育成への影響は職種ごとに異なります。生産性だけでなく、品質・学習機会・責任の所在も測る必要があります。</p>
+          </div>
+        </article>
+      </div>
+      <p id="emptyMessage" class="empty" hidden>条件に合うトレンドがありません。検索語を短くするか、「すべて」を選んでください。</p>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">HOW TO READ</p>
+        <h2>トレンドを誤読しないための見方</h2>
+        <ul class="check-list">
+          <li><strong>能力と運用は別:</strong> ベンチマークで高得点でも、実業務で安定するとは限りません。</li>
+          <li><strong>普及率と成果は別:</strong> 使っている組織が多いことと、利益や品質が改善したことは別の指標です。</li>
+          <li><strong>予測は条件付き:</strong> 市場規模や導入率の予測は前提で大きく変わります。</li>
+          <li><strong>コストは総額で見る:</strong> モデル料金だけでなく、推論時間、連携、評価、監視、人間の確認を含めます。</li>
+          <li><strong>失敗時の影響で選ぶ:</strong> 誤りの被害が大きい用途ほど、権限・確認・記録を厳しくします。</li>
+        </ul>
+      </div>
+      <aside class="panel" aria-labelledby="watchTitle">
+        <h3 id="watchTitle">2027年に向けた注目点</h3>
+        <ol>
+          <li>エージェントが実験から定常運用へ移る範囲</li>
+          <li>小型モデルと上位モデルの使い分けの自動化</li>
+          <li>ツール連携標準の安全性と相互運用性</li>
+          <li>規制対応を製品設計へ組み込む方法</li>
+          <li>計算資源・電力・データ確保の制約</li>
+          <li>若手育成と専門職の役割変化</li>
+        </ol>
+        <p class="note">上記は本ページの整理による注目点であり、将来の結果を保証する予測ではありません。</p>
+      </aside>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">TIMELINE</p>
+        <h2>近年の流れ</h2>
+      </div>
+      <ol class="timeline">
+        <li><time datetime="2022">2022年頃</time><div><strong>対話型生成AIの一般化</strong><p>自然言語で文章やコードを生成する体験が広く知られるようになりました。</p></div></li>
+        <li><time datetime="2023">2023年</time><div><strong>業務ツールへの組み込み</strong><p>文書作成、検索、プログラミング支援など、日常のソフトウェアへ生成AIが入り始めました。</p></div></li>
+        <li><time datetime="2024-11-25">2024年11月</time><div><strong>MCPの発表</strong><p>Anthropicが、AIアプリケーションと外部データ・ツールを接続するためのModel Context Protocolを発表しました。</p></div></li>
+        <li><time datetime="2025">2025年</time><div><strong>エージェント実験の拡大</strong><p>多くの組織がエージェントを試す一方、全社的に拡大している組織はまだ限られていました。</p></div></li>
+        <li><time datetime="2026-08-02">2026年8月</time><div><strong>EU AI法の主要な適用段階</strong><p>EUではAI法の多くの規則が適用段階へ進み、透明性などへの対応がより実務的になっています。詳細は公式タイムラインで確認が必要です。</p></div></li>
+        <li><time datetime="2027">2027年以降</time><div><strong>運用品質と統制の競争</strong><p>モデルの性能だけでなく、評価、監視、費用対効果、安全性を含めた運用力が問われると考えられます。</p></div></li>
+      </ol>
+    </section>
+
+    <section id="risks" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">RISKS</p>
+        <h2>主な課題</h2>
+        <p>便利さと同時に、次の課題への対策が導入の前提になります。</p>
+      </div>
+      <div class="risk-grid">
+        <article><h3>ハルシネーション</h3><p>もっともらしい誤情報を生成することがあります。重要事項は一次資料で確認し、出典表示と検証手順を用意します。</p></article>
+        <article><h3>セキュリティ</h3><p>外部ツール接続や自動実行は、情報漏えいや不正操作の経路にもなります。最小権限と監査が重要です。</p></article>
+        <article><h3>プライバシー・権利</h3><p>個人情報、機密情報、著作物の入力・生成・保存には、目的と権限の確認が必要です。</p></article>
+        <article><h3>偏りと公平性</h3><p>データや設計の偏りが、採用・融資・教育などの判断に影響しないよう評価が必要です。</p></article>
+        <article><h3>コストと環境負荷</h3><p>推論量の増加は費用と電力需要を押し上げます。用途に応じたモデル選択とキャッシュ等が論点です。</p></article>
+        <article><h3>責任の所在</h3><p>AIが実行した操作でも、最終責任を誰が負うのかを組織として明確にする必要があります。</p></article>
+      </div>
+    </section>
+
+    <section id="review" class="section review">
+      <p class="eyebrow">REVIEW NOTE</p>
+      <h2>査読メモ（ハルシネーション対策）</h2>
+      <ul>
+        <li>具体的な数値は、Stanford AI Index 2026、McKinsey State of AI 2025、総務省の白書概要など、確認できた出典に基づくものに限定しました。</li>
+        <li>日本の58.8%は「利用経験率」であり、日常利用率ではありません。また、2025年度調査から15〜19歳が対象に加わっています。</li>
+        <li>組織利用率88%は調査回答に基づく割合であり、すべての企業を直接数えた値ではありません。</li>
+        <li>市場規模や将来導入率など、出典ごとに前提が大きく異なる予測値は、断定的な見出しとして採用していません。</li>
+        <li>個別モデルの優劣や最新ランキングは変化が速く、検証範囲を超えるため、本ページでは扱っていません。</li>
+        <li>規制の適用日・義務は改正や用途で変わるため、実務では公式情報を再確認してください。</li>
+      </ul>
+    </section>
+
+    <section id="sources" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SOURCES</p>
+        <h2>出典・参考リンク</h2>
+        <p>外部リンクは新しいタブで開きます。リンク先の内容は更新される場合があります。</p>
+      </div>
+      <ul class="source-list">
+        <li><a href="https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf" target="_blank" rel="noopener noreferrer">Stanford HAI: AI Index Report 2026, Chapter 4 Economy（PDF）</a></li>
+        <li><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener noreferrer">McKinsey: The state of AI</a></li>
+        <li><a href="https://www.soumu.go.jp/main_content/001082851.pdf" target="_blank" rel="noopener noreferrer">総務省: 令和8年版 情報通信白書（概要）（PDF）</a></li>
+        <li><a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline" target="_blank" rel="noopener noreferrer">European Commission: EU AI Act implementation timeline</a></li>
+        <li><a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noopener noreferrer">Anthropic: Introducing the Model Context Protocol</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>testwebpage — HTML / CSS / JavaScript の動作確認用ページ</p>
+    <p><small>最終更新: 2026年12月27日</small></p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="ページ先頭へ戻る">↑</button>
+</body>
+</html>
